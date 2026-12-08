@@ -1,0 +1,13 @@
+CoReSplat documentation and figures
+Copyright (c) 2026 The CoReSplat Authors.
+
+The CoReSplat authors license their original text and illustrations in
+this release under the Apache License, Version 2.0. See LICENSE.
+
+The method diagram in assets/method.png and the reconstruction comparison
+in assets/teaser.png are from the CoReSplat paper (arXiv:2612.05662).
+
+The input photographs in assets/teaser.png come from DL3DV-Benchmark
+and remain subject to their original terms. The comparison panels show
+reconstructions produced with CoReSplat, QuerySplat, LocusGS, and
+WorldMirror 2.0, as labeled in the figure.
